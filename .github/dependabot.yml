@@ -1,0 +1,11 @@
+# Once a week, look for newer releases of the actions our workflows use and
+# open one pull request that updates their pinned hashes and version comments.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ["*"]
